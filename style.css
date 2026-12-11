@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #222;
+  background: #f4f6f8;
+}
+
+header {
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #1e4e8c, #7b3fa0);
+}
+
+header h1 {
+  margin: 0 0 8px 0;
+}
+
+header p {
+  margin: 0;
+}
+
+.magaza header {
+  background: linear-gradient(135deg, #2e9d7f, #1f7a63);
+}
+
+.klinika header {
+  background: linear-gradient(135deg, #2f6fd6, #1e4e8c);
+}
+
+.geri {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+}
+
+.secim {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.secim h2 {
+  color: #1e4e8c;
+}
+
+.dugme {
+  display: block;
+  color: white;
+  text-decoration: none;
+  border-radius: 14px;
+  padding: 24px;
+  margin: 18px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.15s;
+}
+
+.dugme:hover {
+  transform: translateY(-3px);
+}
+
+.dugme strong {
+  display: block;
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.dugme small {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+.mag {
+  background: linear-gradient(135deg, #2e9d7f, #1f7a63);
+}
+
+.klin {
+  background: linear-gradient(135deg, #2f6fd6, #1e4e8c);
+}
+
+main {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.siyahi {
+  list-style: none;
+  padding: 0;
+}
+
+.kart {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid #2e9d7f;
+}
+
+.kart h3 {
+  margin-top: 0;
+  color: #1f7a63;
+}
+
+.kart h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.klin-kart {
+  border-left-color: #2f6fd6;
+}
+
+.klin-kart h3 {
+  color: #1e4e8c;
+}
+
+.sec-kart {
+  background: white;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.sec-kart summary {
+  cursor: pointer;
+  padding: 18px 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(135deg, #2f6fd6, #1e4e8c);
+}
+
+.sec-kart .siyahi {
+  padding: 16px 20px;
+}
+
+.sec-kart .kart {
+  box-shadow: none;
+  background: #f7f9fc;
+}
+
+.proseduru {
+  padding: 16px 20px 16px 44px;
+  margin: 0;
+}
+
+.proseduru li {
+  padding: 10px 0;
+  border-bottom: 1px solid #e3e8ef;
+}
