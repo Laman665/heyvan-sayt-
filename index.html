@@ -3,44 +3,114 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Heyvan saytı</title>
+  <title>Heyvan Dünyası — Ana səhifə</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Heyvan saytı</h1>
-    <p>Azərbaycanda heyvan mağazaları və baytarlıq klinikaları</p>
-    <nav>
-      <ul class="menu">
-        <li><a href="index.html">Ana səhifə</a></li>
-        <li><a href="magazalar.html">Mağazalar</a></li>
-        <li><a href="klinikalar.html">Baytarlıq klinikaları</a></li>
-        <li><a href="heyvan-sahibi.html">Heyvan sahibi olmaq</a></li>
-      </ul>
-    </nav>
+
+  <!-- Üst menyu -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">🐾 Heyvan Dünyası</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menyunu aç" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="active">Ana səhifə</a>
+        <a href="baytarlik.html">Baytarlıq klinikaları</a>
+        <a href="magaza.html">Heyvan mağazaları</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <h2>Bölmələr</h2>
+  <!-- Giriş bölməsi -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Sevimli dostun üçün lazım olan hər şey, bir yerdə</h1>
+        <p>Yaxınlıqdakı baytarlıq klinikasını və ehtiyacın olan məhsulu hansı mağazada tapa biləcəyini tez tap.</p>
+        <div class="hero-buttons">
+          <a href="baytarlik.html" class="btn btn-primary">Klinikaları gör</a>
+          <a href="magaza.html" class="btn btn-outline">Mağazaları gör</a>
+        </div>
+      </div>
+      <!-- Hələlik emoji. Real şəkil əlavə etmək üçün sonra bunları <img> ilə əvəz edə bilərik -->
+      <div class="hero-pets">
+        <div class="pet-card">🐶</div>
+        <div class="pet-card">🐱</div>
+      </div>
+    </div>
+  </section>
 
-    <ul class="siyahi">
-      <li class="kart">
-        <h3><a href="magazalar.html">Mağazalar</a></h3>
-        <p>Yem, aksesuar, oyuncaq və gigiyena məhsulları.</p>
-      </li>
-      <li class="kart">
-        <h3><a href="klinikalar.html">Baytarlıq klinikaları</a></h3>
-        <p>Müayinə, vaksinasiya, cərrahiyyə və laboratoriya xidmətləri.</p>
-      </li>
-      <li class="kart">
-        <h3><a href="heyvan-sahibi.html">Heyvan sahibi olmaq</a></h3>
-        <p>Hansı heyvanı seçmək və ona necə baxmaq barədə məlumat.</p>
-      </li>
-    </ul>
+  <main class="container">
+
+    <!-- Mütləq bölmələr -->
+    <section class="section">
+      <h2 class="section-title">Əsas xidmətlər</h2>
+      <div class="cards">
+
+        <article class="card">
+          <div class="card-icon">🏥</div>
+          <h3>Baytarlıq klinikaları</h3>
+          <p>Peyvənd, baxış və təcili yardım üçün ən yaxın klinikanı tap.</p>
+          <ul class="card-info">
+            <li>📍 Ünvan: nümunə ünvan</li>
+            <li>🕘 İş saatı: nümunə 09:00 – 21:00</li>
+          </ul>
+          <a href="baytarlik.html" class="btn btn-small">Ətraflı bax</a>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🛍️</div>
+          <h3>Heyvan mağazaları</h3>
+          <p>Yem, oyuncaq, aksesuar və dərman axtarırsansa, buradan bax.</p>
+          <ul class="card-info">
+            <li>📍 Ünvan: nümunə ünvan</li>
+            <li>🕘 İş saatı: nümunə 10:00 – 22:00</li>
+          </ul>
+          <a href="magaza.html" class="btn btn-small">Ətraflı bax</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Sonrakı fazalar üçün -->
+    <section class="section">
+      <h2 class="section-title">Yaxında</h2>
+      <div class="cards">
+
+        <article class="card card-soon">
+          <span class="badge">Tezliklə</span>
+          <div class="card-icon">🐾</div>
+          <h3>Heyvan sahiblənirəm</h3>
+          <p>Sevgiyə ehtiyacı olan heyvanlara yuva tapmaq üçün elanlar.</p>
+        </article>
+
+        <article class="card card-soon">
+          <span class="badge">Tezliklə</span>
+          <div class="card-icon">💝</div>
+          <h3>Heyvan sahibləndirirəm</h3>
+          <p>Öz heyvanın üçün yeni və sevgi dolu yuva elan et.</p>
+        </article>
+
+      </div>
+    </section>
+
   </main>
 
-  <footer>
-    <p>Sınaq mərhələsidir: səhifədəki məlumatlar uydurmadır.</p>
+  <footer class="site-footer">
+    <p>Sınaq mərhələsidir. Bütün ünvan, saat və məlumatlar nümunədir.</p>
   </footer>
+
+  <script>
+    // ☰ düyməsi ilə telefonda menyunu aç-bağla
+    const toggle = document.getElementById("menuToggle");
+    const nav = document.getElementById("mainNav");
+
+    toggle.addEventListener("click", () => {
+      const isOpen = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", isOpen);
+      toggle.textContent = isOpen ? "✕" : "☰";
+    });
+  </script>
+
 </body>
 </html>
